@@ -2,7 +2,7 @@
 
 관심 주제를 입력하면 AI가 자동으로 뉴스 리포트를 생성해주는 대시보드 웹앱입니다.
 
-🔗 **[라이브 데모 보기](https://[your-username].github.io/ai-news-report/)**
+🔗 **[라이브 데모 보기](https://ryumario.github.io/ai-news-report/)**
 
 ---
 
